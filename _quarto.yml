@@ -3,18 +3,31 @@ project:
   output-dir: docs
 
 website:
-  title: "marciskotnicki.com"
+  title: "Marci Skotnicki, Ph.D."
   navbar:
-    left:
-      - href: index.qmd
-        text: Home
-      - about.qmd
+    search: true
+    right:
+      - icon: "bi bi-file-earmark-person"
+        text: "CV"
+        href: cv.pdf
+        target: _blank
+      - icon: github
+        text: GitHub
+        href: https://github.com/marcihorn
+        target: _blank
+      - text: Connect
+        menu:
+        - icon: linkedin
+          text: LinkedIn
+          href: https://www.linkedin.com/in/marcihornskotnicki/
+          target: _blank
 
 format:
   html:
-    theme: cosmo
+    theme: cerulean
     css: styles.css
-    toc: true
 
+editor: source
+    
 
 

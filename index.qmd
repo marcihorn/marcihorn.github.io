@@ -1,7 +1,15 @@
 ---
 title: "marciskotnicki.com"
+subtitle: "Ph.D. in Psychological Sciences"
+about:
+  template: jolla
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/marcihornskotnicki/
+    - icon: github
+      text: Github
+      href: https://github.com/marcihorn
+
 ---
-
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I am interested in understanding
